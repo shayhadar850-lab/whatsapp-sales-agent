@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment variables (sensitive)
+.env
+
+# WhatsApp session data
+.wwebjs_cache/
+data/session/
+data/memory/
+
+# Logs
+data/logs/
+*.log
+
+# Generated files
+qr-code.png
+data/cache/
+
+# Claude Code internal
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
